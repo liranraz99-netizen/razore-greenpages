@@ -35,4 +35,6 @@
   try{var c=document.getElementById('cookie');if(c&&!localStorage.getItem('rz_notice')){c.hidden=false;document.getElementById('cookie-ok').addEventListener('click',function(){localStorage.setItem('rz_notice','1');c.hidden=true;});}}catch(e){}
 })();
 
+(function(){function m(){var h=0;document.querySelectorAll('.sticky-cta').forEach(function(e){var r=e.getBoundingClientRect(),s=getComputedStyle(e);if(s.position==='fixed'&&s.display!=='none'&&r.height>0&&r.bottom>=innerHeight-24)h=Math.max(h,innerHeight-r.top);});document.documentElement.style.setProperty('--qa-fab-h',h+'px');}if(document.readyState!=='loading')m();else document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);addEventListener('resize',m);})();
+
 document.querySelectorAll('.vfacade').forEach(function(f){var b=f.querySelector('.vplay');if(!b)return;b.addEventListener('click',function(){var fr=document.createElement('iframe');fr.src='https://www.youtube-nocookie.com/embed/'+f.dataset.vid+'?autoplay=1&rel=0';fr.title=f.dataset.title;fr.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';fr.allowFullscreen=true;fr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');var v=f.querySelector('.vframe');v.innerHTML='';v.appendChild(fr);fr.focus();});});
