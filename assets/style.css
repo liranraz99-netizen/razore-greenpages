@@ -323,3 +323,9 @@ body{padding-bottom:84px}
 .vplay svg{width:36px;height:36px;margin-inline-start:4px}.vplay:hover{transform:scale(1.06)}.vplay:focus-visible{outline:4px solid #FFD54A;outline-offset:3px}
 .vfacade figcaption{font-size:.95rem;margin-top:.6rem;line-height:1.6}.vsec{align-items:center}
 @media (prefers-reduced-motion:reduce){.vplay{transition:none}}
+
+.rfig{margin:1.6rem 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem}
+.rfig img{display:block;width:100%;height:auto;border-radius:10px}
+.rfig figcaption{font-size:.92rem;line-height:1.6;margin:.55rem .3rem .1rem;color:var(--ink-2,#33403A)}
+.answer-box{background:var(--leaf-soft,#EAF3EE);border-inline-start:4px solid var(--primary);padding:.8rem 1rem;border-radius:10px}
+.faq-list li{margin:.0 0 .8rem}
