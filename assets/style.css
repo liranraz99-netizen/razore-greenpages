@@ -336,3 +336,5 @@ body{padding-bottom:84px}
 .rfig figcaption{font-size:.92rem;line-height:1.6;margin:.55rem .3rem .1rem;color:var(--ink-2,#33403A)}
 .answer-box{background:var(--leaf-soft,#EAF3EE);border-inline-start:4px solid var(--primary);padding:.8rem 1rem;border-radius:10px}
 .faq-list li{margin:.0 0 .8rem}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
